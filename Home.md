@@ -1,4 +1,4 @@
-简体中文 | [English](./Home.en-US.md)
+简体中文 | [English](Home.en-US.md)
 <h1 align="center">Vue Antd Admin</h1>
 
 <div align="center">
